@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saffron &amp; Ember — Food Express | UAF Depalpur, Okara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <div class="brand-mark">S</div>
+        <div class="brand-text">
+          <strong>Saffron &amp; Ember</strong>
+          <span>Food Express</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="track.html">Track Order</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="openCartBtn" aria-label="Open Cart">
+          🛒
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <div id="authArea">
+          <a href="auth.html" class="btn btn-primary btn-sm">Login / Signup</a>
+        </div>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="reveal visible">
+        <div class="eyebrow">🔥 University of Agriculture Faisalabad, Depalpur, Okara</div>
+        <h1>Bold Flavors, <span>Delivered Fast</span> to Your Table.</h1>
+        <p>
+          Discover 32 handcrafted Continental, authentic Desi, sizzling Fast Food, and chilled Beverages —
+          prepared fresh to order with real-time order tracking.
+        </p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn btn-primary">Explore Full Menu</a>
+          <a href="track.html" class="btn btn-outline">🛵 Track Your Order</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <strong>32+</strong>
+            <span>Fresh Dishes</span>
+          </div>
+          <div class="stat">
+            <strong>25 min</strong>
+            <span>Campus Delivery</span>
+          </div>
+          <div class="stat">
+            <strong>4.9 ★</strong>
+            <span>Guest Rating</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal visible">
+        <div class="hero-card">
+          <img src="images/hero.jpg" alt="Signature grilled platter at Saffron and Ember" />
+        </div>
+        <div class="floating-pill top">
+          <div class="pill-icon">⚡</div>
+          <div>
+            <strong>Free Delivery</strong>
+            <span>On orders above PKR 1,500</span>
+          </div>
+        </div>
+        <div class="floating-pill bottom">
+          <div class="pill-icon">📡</div>
+          <div>
+            <strong>Live Order Tracking</strong>
+            <span>From kitchen to doorstep</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="eyebrow">Our Services</div>
+        <h2>More Than Just a Food Point</h2>
+        <p>Whether you are grabbing lunch between lectures or hosting a campus dinner, we serve excellence every time.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">🛵</div>
+          <h3>Express Delivery</h3>
+          <p>Hot and fresh doorstep delivery across UAF Depalpur Campus, hostels, and nearby Okara neighborhoods.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🍽️</div>
+          <h3>Cozy Dine-In</h3>
+          <p>Warm, aesthetic seating designed for friends, families, and study groups with fast table service.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🛍️</div>
+          <h3>Quick Takeaway</h3>
+          <p>Pre-order online and pick up your meal piping hot without waiting in line during peak breaks.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">🎉</div>
+          <h3>Event Catering</h3>
+          <p>Custom platters and buffet menus for university societies, seminars, birthdays, and family gatherings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="eyebrow">Our Full Menu</div>
+        <h2>Curated Cravings for Every Mood</h2>
+        <p>Browse Continental classics, traditional Desi favorites, loaded Fast Food, and refreshing Beverages — all freshly priced in PKR.</p>
+      </div>
+
+      <div class="menu-controls reveal">
+        <div class="filter-tabs" id="filterTabs">
+          <button class="tab-btn active" data-category="All">All <span class="tab-count" id="countAll">32</span></button>
+          <button class="tab-btn" data-category="Continental">Continental <span class="tab-count" id="countContinental">8</span></button>
+          <button class="tab-btn" data-category="Desi">Desi <span class="tab-count" id="countDesi">8</span></button>
+          <button class="tab-btn" data-category="Fast Food">Fast Food <span class="tab-count" id="countFast">8</span></button>
+          <button class="tab-btn" data-category="Beverages">Beverages <span class="tab-count" id="countBev">8</span></button>
+        </div>
+
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="text" id="menuSearch" placeholder="Search dishes, flavors..." />
+        </div>
+      </div>
+
+      <div class="menu-meta">
+        <span id="menuResultText">Showing 32 dishes</span>
+        <span>Free Express Delivery on orders above PKR 1,500</span>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- Populated dynamically by js/app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Blogs & Live Tracking Highlight Strip -->
+  <section style="padding-top: 20px;">
+    <div class="container">
+      <div class="promo-strip">
+        <div class="promo-card reveal">
+          <div>
+            <div class="eyebrow">📖 Culinary Journal</div>
+            <h3>Read Our Food Blogs</h3>
+            <p>Explore chef secrets behind our charcoal karahi, late-night UAF study meals, and fresh local ingredients from Punjab farms.</p>
+          </div>
+          <a href="blogs.html" class="btn btn-outline" style="width:fit-content;">Browse All Blogs →</a>
+        </div>
+        <div class="promo-card reveal">
+          <div>
+            <div class="eyebrow">🛵 Real-Time Updates</div>
+            <h3>Live Order Tracking</h3>
+            <p>Already placed an order? Enter your Order ID to see live kitchen preparation, rider dispatch, and estimated arrival time.</p>
+          </div>
+          <a href="track.html" class="btn btn-primary" style="width:fit-content;">Track My Order →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location Section -->
+  <section class="location-section" id="location">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="eyebrow">Visit Us</div>
+        <h2>Find Saffron &amp; Ember</h2>
+        <p>Proudly serving students, faculty, and food lovers at University of Agriculture Faisalabad, Depalpur Campus, Okara.</p>
+      </div>
+
+      <div class="location-grid">
+        <div class="location-info reveal">
+          <div class="info-row">
+            <div class="info-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <span>University of Agriculture Faisalabad (UAF), Sub-Campus Depalpur, Okara, Punjab, Pakistan</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">🕒</div>
+            <div>
+              <strong>Opening Hours</strong>
+              <span>Monday – Sunday: 10:00 AM – 12:00 AM</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">📞</div>
+            <div>
+              <strong>Order Hotline</strong>
+              <span>+92 300 123 4567</span>
+            </div>
+          </div>
+          <div class="info-row">
+            <div class="info-icon">✉️</div>
+            <div>
+              <strong>Email</strong>
+              <span>hello@saffronandember.pk</span>
+            </div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=University+of+Agriculture+Faisalabad+Depalpur+Campus+Okara"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Get Directions ↗
+            </a>
+            <a href="contact.html" class="btn btn-outline">Contact Us</a>
+          </div>
+        </div>
+
+        <div class="map-wrap reveal">
+          <iframe
+            title="Saffron and Ember Location - University of Agriculture Faisalabad Depalpur Okara"
+            src="https://maps.google.com/maps?q=University%20of%20Agriculture%20Faisalabad%20Depalpur%20Campus%20Okara&t=&z=14&ie=UTF8&iwloc=&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="#home" class="brand" style="margin-bottom: 14px;">
+            <div class="brand-mark">S</div>
+            <div class="brand-text">
+              <strong>Saffron &amp; Ember</strong>
+              <span>Food Express</span>
+            </div>
+          </a>
+          <p>Freshly prepared Continental, Desi, Fast Food, and Beverages at University of Agriculture Faisalabad, Depalpur Campus, Okara.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#menu">Menu</a>
+          <a href="blogs.html">Blogs</a>
+          <a href="track.html">Track Order</a>
+        </div>
+        <div class="footer-col">
+          <h4>Menu Categories</h4>
+          <a href="#menu" data-jump-cat="Continental">Continental (8)</a>
+          <a href="#menu" data-jump-cat="Desi">Desi (8)</a>
+          <a href="#menu" data-jump-cat="Fast Food">Fast Food (8)</a>
+          <a href="#menu" data-jump-cat="Beverages">Beverages (8)</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="contact.html">Contact Us</a>
+          <a href="auth.html">Login / Signup</a>
+          <a href="#location">Location Map</a>
+          <p>+92 300 123 4567</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Saffron &amp; Ember Food Express — UAF Depalpur, Okara. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <h3>Your Cart</h3>
+      <button class="close-btn" id="closeCartBtn" aria-label="Close Cart">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-footer">
+      <div class="summary-row"><span>Subtotal</span><span id="cartSubtotal">PKR 0</span></div>
+      <div class="summary-row"><span>Delivery Fee</span><span id="cartDelivery">PKR 0</span></div>
+      <div class="summary-row total"><span>Total</span><span id="cartTotal">PKR 0</span></div>
+      <button class="btn btn-primary" style="width: 100%;" id="checkoutBtn">Proceed to Checkout →</button>
+    </div>
+  </aside>
+
+  <!-- Checkout Modal -->
+  <div class="modal" id="checkoutModal">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:18px;">
+        <h3>Complete Your Order</h3>
+        <button class="close-btn" id="closeCheckoutBtn">✕</button>
+      </div>
+      <form id="checkoutForm">
+        <div class="form-group">
+          <label>Order Type</label>
+          <div class="segmented" id="orderTypeToggle">
+            <button type="button" class="seg-btn active" data-type="Express Delivery">🛵 Express Delivery</button>
+            <button type="button" class="seg-btn" data-type="Quick Takeaway">🛍️ Quick Takeaway</button>
+          </div>
+        </div>
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="orderName">Full Name</label>
+            <input type="text" id="orderName" required placeholder="e.g. Ali Hassan" />
+          </div>
+          <div class="form-group">
+            <label for="orderPhone">Phone Number</label>
+            <input type="tel" id="orderPhone" required placeholder="e.g. 0300-1234567" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="orderAddress" id="orderAddressLabel">Delivery Address / Hostel / Dept</label>
+          <textarea id="orderAddress" rows="2" required placeholder="e.g. UAF Depalpur Campus, Boys Hostel Room 12"></textarea>
+        </div>
+        <div class="form-group">
+          <label for="paymentMethod">Payment Method</label>
+          <select id="paymentMethod">
+            <option value="Cash on Delivery">Cash on Delivery</option>
+            <option value="JazzCash / EasyPaisa">JazzCash / EasyPaisa</option>
+            <option value="Card on Delivery">Card on Delivery</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="orderNotes">Special Instructions (Optional)</label>
+          <input type="text" id="orderNotes" placeholder="e.g. Extra spicy, no ice, call on arrival" />
+        </div>
+        <div style="background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin-bottom:16px;display:flex;justify-content:space-between;font-weight:700;">
+          <span>Payable Total</span>
+          <span style="color:var(--accent);" id="checkoutPayable">PKR 0</span>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Confirm &amp; Place Order</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Order Confirmation Modal -->
+  <div class="modal" id="confirmModal">
+    <div class="modal-card" style="text-align:center;">
+      <div style="font-size:2.8rem;margin-bottom:8px;">🎉</div>
+      <h2 style="font-family:var(--font-display);font-size:1.8rem;margin-bottom:6px;">Order Confirmed!</h2>
+      <p style="color:var(--text-muted);font-size:0.94rem;">Your meal is now queued in the Saffron &amp; Ember kitchen.</p>
+      <div class="confirm-id-box">
+        <span style="font-size:0.78rem;text-transform:uppercase;letter-spacing:1.5px;color:var(--text-muted);">Your Tracking ID</span>
+        <strong id="confirmedOrderId">ORD-000000</strong>
+        <span style="font-size:0.86rem;color:var(--text-muted);" id="confirmedOrderMeta"></span>
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+        <a href="track.html" id="trackOrderNowBtn" class="btn btn-primary">🛵 Track Order Live →</a>
+        <button type="button" class="btn btn-outline" id="closeConfirmBtn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Order History Modal -->
+  <div class="modal" id="ordersModal">
+    <div class="modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:18px;">
+        <h3>My Orders</h3>
+        <button class="close-btn" id="closeOrdersBtn">✕</button>
+      </div>
+      <div id="ordersList"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/local-data.js"></script>
+  <script src="js/local-backend.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

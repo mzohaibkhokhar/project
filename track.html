@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Track Your Order — Saffron &amp; Ember Food Express</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">S</div>
+        <div class="brand-text">
+          <strong>Saffron &amp; Ember</strong>
+          <span>Food Express</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="track.html" class="active">Track Order</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="index.html#menu" class="btn btn-outline btn-sm">Order Now</a>
+        <a href="auth.html" class="btn btn-primary btn-sm">Login</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero" style="padding-bottom:84px;">
+    <div class="container">
+      <div class="eyebrow">🛵 Live Kitchen-to-Doorstep Status</div>
+      <h1>Track Your <span>Order Live</span></h1>
+      <p>Enter your Order ID (e.g. ORD-AB12CD) to follow every stage from kitchen preparation to delivery at UAF Depalpur Campus, Okara.</p>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="track-search-card">
+      <form class="track-search-form" id="trackForm">
+        <input type="text" id="trackInput" placeholder="Enter Order ID (e.g. ORD-7K4M2P)" required />
+        <button type="submit" class="btn btn-primary">Track Order</button>
+      </form>
+      <div id="recentOrderHint" style="margin-top:12px;font-size:0.84rem;color:var(--text-muted);text-align:center;"></div>
+    </div>
+  </div>
+
+  <section style="padding-top:10px;">
+    <div class="container">
+      <div class="auth-msg" id="trackError" style="max-width:680px;margin:0 auto 24px;"></div>
+      <div id="trackContent"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand" style="margin-bottom:14px;">
+            <div class="brand-mark">S</div>
+            <div class="brand-text">
+              <strong>Saffron &amp; Ember</strong>
+              <span>Food Express</span>
+            </div>
+          </a>
+          <p>Continental, Desi, Fast Food &amp; Beverages crafted fresh at UAF Depalpur Campus, Okara.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="index.html#menu">Full Menu</a>
+          <a href="blogs.html">Blogs</a>
+          <a href="track.html">Track Order</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="contact.html">Contact Us</a>
+          <a href="auth.html">Login / Signup</a>
+          <a href="index.html#location">Location Map</a>
+        </div>
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <p>UAF Sub-Campus Depalpur, Okara, Punjab</p>
+          <p>Daily: 10:00 AM – 12:00 AM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Saffron &amp; Ember Food Express — UAF Depalpur, Okara. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/local-data.js"></script>
+  <script src="js/local-backend.js"></script>
+  <script src="js/track.js"></script>
+</body>
+</html>

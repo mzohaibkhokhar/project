@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Saffron &amp; Ember Food Express | UAF Depalpur, Okara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">S</div>
+        <div class="brand-text">
+          <strong>Saffron &amp; Ember</strong>
+          <span>Food Express</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+        <li><a href="blogs.html">Blogs</a></li>
+        <li><a href="track.html">Track Order</a></li>
+        <li><a href="contact.html" class="active">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="index.html#menu" class="btn btn-outline btn-sm">Order Now</a>
+        <a href="auth.html" class="btn btn-primary btn-sm">Login</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="eyebrow">💬 We'd Love to Hear From You</div>
+      <h1>Get in <span>Touch With Us</span></h1>
+      <p>Questions about catering, campus delivery, feedback, or custom group orders? Reach out and our team at UAF Depalpur, Okara will respond quickly.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-cards reveal visible">
+          <div class="contact-tile">
+            <div class="info-icon">📍</div>
+            <div>
+              <strong>Our Location</strong>
+              <p style="color:var(--text-muted);font-size:0.92rem;">University of Agriculture Faisalabad (UAF), Sub-Campus Depalpur, Okara, Punjab, Pakistan</p>
+            </div>
+          </div>
+          <div class="contact-tile">
+            <div class="info-icon">📞</div>
+            <div>
+              <strong>Hotline &amp; WhatsApp</strong>
+              <p style="color:var(--text-muted);font-size:0.92rem;">+92 300 123 4567 · +92 301 555 0198</p>
+            </div>
+          </div>
+          <div class="contact-tile">
+            <div class="info-icon">✉️</div>
+            <div>
+              <strong>Email Support</strong>
+              <p style="color:var(--text-muted);font-size:0.92rem;">hello@saffronandember.pk<br/>catering@saffronandember.pk</p>
+            </div>
+          </div>
+          <div class="contact-tile">
+            <div class="info-icon">🕒</div>
+            <div>
+              <strong>Opening Hours</strong>
+              <p style="color:var(--text-muted);font-size:0.92rem;">Monday – Sunday: 10:00 AM – 12:00 AM<br/>Late-night delivery active across campus hostels.</p>
+            </div>
+          </div>
+
+          <div class="map-wrap" style="min-height: 250px;">
+            <iframe
+              title="Saffron and Ember Map - UAF Depalpur Okara"
+              src="https://maps.google.com/maps?q=University%20of%20Agriculture%20Faisalabad%20Depalpur%20Campus%20Okara&t=&z=14&ie=UTF8&iwloc=&output=embed"
+              style="min-height: 250px;"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal visible">
+          <h2>Send Us a Message</h2>
+          <p style="color:var(--text-muted);font-size:0.92rem;margin-bottom:22px;">Every message is stored safely in our backend so our manager can follow up promptly.</p>
+
+          <div class="auth-msg" id="contactMsg"></div>
+
+          <form id="contactForm">
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="cName">Full Name</label>
+                <input type="text" id="cName" required placeholder="e.g. Muhammad Ali" />
+              </div>
+              <div class="form-group">
+                <label for="cPhone">Phone Number</label>
+                <input type="tel" id="cPhone" placeholder="e.g. 0300-1234567" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cEmail">Email Address</label>
+              <input type="email" id="cEmail" required placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="cSubject">Subject</label>
+              <select id="cSubject">
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="Order Support">Order Support</option>
+                <option value="Event Catering">Event / Society Catering</option>
+                <option value="Feedback">Food &amp; Service Feedback</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cMessage">Your Message</label>
+              <textarea id="cMessage" rows="5" required placeholder="Tell us how we can help you..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Send Message →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">Quick Answers</div>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-grid">
+        <div class="faq-card">
+          <h4>How long does delivery take?</h4>
+          <p>Most orders inside UAF Depalpur Campus and hostels arrive within 20–30 minutes depending on kitchen volume.</p>
+        </div>
+        <div class="faq-card">
+          <h4>Is delivery free?</h4>
+          <p>Yes! All Express Delivery orders of PKR 1,500 or above are delivered completely free, and Takeaway is always free.</p>
+        </div>
+        <div class="faq-card">
+          <h4>Can we book catering for university events?</h4>
+          <p>Absolutely. Select "Event / Society Catering" in the form above with your guest count and preferred date.</p>
+        </div>
+        <div class="faq-card">
+          <h4>How can I track my order?</h4>
+          <p>Copy your Order ID after checkout and enter it anytime on our <a href="track.html" style="color:var(--accent);text-decoration:underline;">Live Order Tracking</a> page.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand" style="margin-bottom:14px;">
+            <div class="brand-mark">S</div>
+            <div class="brand-text">
+              <strong>Saffron &amp; Ember</strong>
+              <span>Food Express</span>
+            </div>
+          </a>
+          <p>Continental, Desi, Fast Food &amp; Beverages crafted fresh at UAF Depalpur Campus, Okara.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <a href="index.html">Home</a>
+          <a href="index.html#menu">Full Menu</a>
+          <a href="blogs.html">Blogs</a>
+          <a href="track.html">Track Order</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="contact.html">Contact Us</a>
+          <a href="auth.html">Login / Signup</a>
+          <a href="index.html#location">Location Map</a>
+        </div>
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <p>UAF Sub-Campus Depalpur, Okara, Punjab</p>
+          <p>Daily: 10:00 AM – 12:00 AM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Saffron &amp; Ember Food Express — UAF Depalpur, Okara. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="js/local-data.js"></script>
+  <script src="js/local-backend.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>
